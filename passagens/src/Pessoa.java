@@ -5,7 +5,9 @@ public abstract class Pessoa {
     private String email;
 
     protected Pessoa(int id, String nome, String email) {
-        this.id = id; this.nome = nome; this.email = email;
+        this.id = id;
+        this.nome = nome;
+        this.email = email;
     }
 
     public int getId() { return id; }

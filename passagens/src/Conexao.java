@@ -40,7 +40,7 @@ public class Conexao {
         }
     }
 
-    /** Converte erros SQL em mensagens amigáveis. */
+
     public static AppException traduzir(SQLException e) {
         String m = e.getMessage() == null ? "" : e.getMessage();
         if (m.contains("UNIQUE"))
